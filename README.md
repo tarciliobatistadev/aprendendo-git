@@ -31,3 +31,10 @@ git commit -m "primeiro commit"
 git config user.name "Seu Nome"
 git config user.email "seunome@email.com"
 ~~~
+
+#### git branch
+- Comando para realizar alterações na ramificação.
+
+~~~ bash
+git branch -M main
+~~~

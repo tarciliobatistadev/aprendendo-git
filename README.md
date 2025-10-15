@@ -23,3 +23,11 @@ git add nome-do-arquivo
 ~~~ bash
 git commit -m "primeiro commit"
 ~~~
+
+#### git config
+- Comando para configurar responsável pelas alterações.
+
+~~~ bash
+git config user.name "nome-do-usuario"
+git config user.email "usuario@email.com"
+~~~
